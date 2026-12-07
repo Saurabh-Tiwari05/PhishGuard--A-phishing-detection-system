@@ -1,0 +1,48 @@
+@'
+# Node.js dependencies
+node_modules/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# ML datasets - do not commit raw or processed datasets
+ml/data/
+
+# Trained model binaries and checkpoints
+ml/models/checkpoints/
+ml/models/exported/
+
+# Generated scan artifacts
+storage/*
+!storage/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .\.gitignore -Encoding utf8
