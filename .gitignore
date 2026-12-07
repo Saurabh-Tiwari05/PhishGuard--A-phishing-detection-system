@@ -46,3 +46,16 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 '@ | Set-Content -Path .\.gitignore -Encoding utf8
+# Preserve ML data directory structure, but ignore actual datasets
+!ml/data/
+!ml/data/**/
+!ml/data/**/.gitkeep
+
+# Preserve storage directory structure, but ignore generated artifacts
+!storage/**/
+!storage/**/.gitkeep
+
+# Ignore actual ML datasets
+ml/data/*
+!ml/data/**/
+!ml/data/**/.gitkeep
